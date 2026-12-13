@@ -2,6 +2,23 @@
 
 DiceRoller is a .NET 10 console app that rolls two dice.
 
+## Download and run
+
+Download the archive for your platform from **Releases**:
+
+- Windows x64: `diceroller-win-x64.zip`
+- Linux x64: `diceroller-linux-x64.tar.gz`
+- macOS ARM64 (Apple Silicon): `diceroller-osx-arm64.tar.gz`
+
+These are self-contained builds and do not require a separately installed .NET
+runtime. Extract the archive and run the executable for your platform:
+
+- Windows: run `DiceRoller.exe`.
+- Linux: run `./DiceRoller` from the extracted directory.
+- macOS Apple Silicon: run `./DiceRoller` from the extracted directory.
+
+The Linux and macOS packages are only for their listed architectures.
+
 ## Publish output comparison
 
 Measured on Windows x64 with .NET SDK 10.0.405. Directory sizes are the total
