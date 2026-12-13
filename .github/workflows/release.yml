@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        rid: [win-x64]
+        rid: [win-x64, linux-x64, osx-arm64]
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-dotnet@v5
